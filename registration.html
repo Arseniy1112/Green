@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация | Зеленая волна — Сочи</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <svg width="60" height="60" viewBox="0 0 60 60" class="logo-svg">
+                        <path d="M30,5 C40,5 50,15 50,25 C50,35 40,45 30,45 C20,45 10,35 10,25 C10,15 20,5 30,5 Z" fill="#2E8B57"/>
+                        <path d="M30,15 C36,15 40,20 40,25 C40,30 36,35 30,35 C24,35 20,30 20,25 C20,20 24,15 30,15 Z" fill="white"/>
+                        <path d="M25,50 L35,50 L40,55 L20,55 Z" fill="#2E8B57"/>
+                        <path d="M30,0 L35,10 L25,10 Z" fill="#2E8B57"/>
+                    </svg>
+                    <div class="logo-text">
+                        <span class="logo-title">Зеленая волна</span>
+                        <span class="logo-subtitle">Сочи 2025</span>
+                    </div>
+                </a>
+                
+                <nav class="nav">
+                    <button class="menu-toggle" id="menuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-list" id="navList">
+                        <li><a href="index.html#program">Программа фестиваля</a></li>
+                        <li><a href="map.html">Карта фестиваля</a></li>
+                        <li><a href="index.html#registration">Стать волонтером</a></li>
+                        <li><a href="workshop.html">Эко-мастерские</a></li>
+                        <li><a href="index.html#footer">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+                <a href="account.html" class="btn btn-outline">
+                    <i class="fas fa-user"></i> Личный кабинет
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="registration-page">
+        <div class="container">
+            <div class="page-header">
+                <h1 class="page-title">Регистрация на фестиваль</h1>
+                <p class="page-subtitle">Заполните форму, чтобы стать частью экологического движения</p>
+            </div>
+            
+            <!-- Индикатор прогресса -->
+            <div class="registration-progress">
+                <div class="progress-steps">
+                    <div class="step active">
+                        <div class="step-number">1</div>
+                        <div class="step-label">Выбор роли</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-label">Персональные данные</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-label">Дополнительная информация</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <div class="step-label">Подтверждение</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Форма регистрации -->
+            <form class="registration-form-full" id="registrationForm">
+                <!-- Ступень 1: Выбор роли -->
+                <div class="form-step active" id="step1">
+                    <h2 class="step-title">Выберите свою роль</h2>
+                    <p class="step-description">Определите, как вы хотите участвовать в фестивале</p>
+                    
+                    <div class="role-selection">
+                        <div class="role-option" data-role="participant">
+                            <div class="role-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3 class="role-title">Я Участник</h3>
+                            <p class="role-description">
+                                Хочу посетить мероприятия фестиваля, участвовать в мастер-классах и лекциях
+                            </p>
+                            <div class="role-benefits">
+                                <span><i class="fas fa-check"></i> Доступ ко всем активностям</span>
+                                <span><i class="fas fa-check"></i> Эко-сувениры</span>
+                                <span><i class="fas fa-check"></i> Сертификат участника</span>
+                            </div>
+                        </div>
+                        
+                        <div class="role-option" data-role="volunteer">
+                            <div class="role-icon">
+                                <i class="fas fa-hands-helping"></i>
+                            </div>
+                            <h3 class="role-title">Я Волонтер</h3>
+                            <p class="role-description">
+                                Хочу помочь в организации фестиваля и внести вклад в экологическое движение
+                            </p>
+                            <div class="role-benefits">
+                                <span><i class="fas fa-check"></i> Форма волонтера</span>
+                                <span><i class="fas fa-check"></i> Питание</span>
+                                <span><i class="fas fa-check"></i> Благодарственное письмо</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <input type="hidden" id="userRole" name="role" value="">
+                    
+                    <div class="step-buttons">
+                        <button type="button" class="btn btn-primary" id="nextStep1">Продолжить</button>
+                    </div>
+                </div>
+                
+                <!-- Ступень 2: Персональные данные -->
+                <div class="form-step" id="step2">
+                    <h2 class="step-title">Персональные данные</h2>
+                    <p class="step-description">Заполните основную информацию о себе</p>
+                    
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="firstName">Имя *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastName">Фамилия *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="birthDate">Дата рождения *</label>
+                            <input type="date" id="birthDate" name="birthDate" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Номер телефона *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+7 (___) ___-__-__">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="city">Город *</label>
+                            <input type="text" id="city" name="city" list="cities" required>
+                            <datalist id="cities">
+                                <option value="Сочи">
+                                <option value="Адлер">
+                                <option value="Лазаревское">
+                                <option value="Хоста">
+                                <option value="Краснодар">
+                                <option value="Москва">
+                                <option value="Санкт-Петербург">
+                                <option value="Новосибирск">
+                                <option value="Екатеринбург">
+                                <option value="Казань">
+                            </datalist>
+                        </div>
+                    </div>
+                    
+                    <div class="step-buttons">
+                        <button type="button" class="btn btn-outline" id="prevStep2">Назад</button>
+                        <button type="button" class="btn btn-primary" id="nextStep2">Продолжить</button>
+                    </div>
+                </div>
+                
+                <!-- Ступень 3: Дополнительная информация -->
+                <div class="form-step" id="step3">
+                    <h2 class="step-title">Дополнительная информация</h2>
+                    <p class="step-description" id="step3Description"></p>
+                    
+                    <!-- Для участника -->
+                    <div class="step-content" id="participantContent">
+                        <div class="form-group">
+                            <label>Выберите интересующие вас активности *</label>
+                            <div class="checkbox-grid">
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="activity1" name="activities" value="Мастер-классы">
+                                    <label for="activity1">Мастер-классы</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="activity2" name="activities" value="Лекции и семинары">
+                                    <label for="activity2">Лекции и семинары</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="activity3" name="activities" value="Экскурсии">
+                                    <label for="activity3">Экскурсии</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="activity4" name="activities" value="Детские программы">
+                                    <label for="activity4">Детские программы</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="activity5" name="activities" value="Спортивные мероприятия">
+                                    <label for="activity5">Спортивные мероприятия</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="activity6" name="activities" value="Концерты">
+                                    <label for="activity6">Концерты</label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="groupSize">Количество человек в группе (включая вас)</label>
+                            <input type="number" id="groupSize" name="groupSize" min="1" max="10" value="1">
+                        </div>
+                    </div>
+                    
+                    <!-- Для волонтера -->
+                    <div class="step-content" id="volunteerContent">
+                        <div class="form-group">
+                            <label>Выберите предпочтительную зону работы *</label>
+                            <div class="radio-group">
+                                <div class="radio-item">
+                                    <input type="radio" id="zone1" name="workZone" value="Инфо-стойка" required>
+                                    <label for="zone1">Инфо-стойка</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" id="zone2" name="workZone" value="Детская зона">
+                                    <label for="zone2">Детская зона</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" id="zone3" name="workZone" value="Сортировка отходов">
+                                    <label for="zone3">Сортировка отходов</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" id="zone4" name="workZone" value="Координация">
+                                    <label for="zone4">Координация</label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="experience">Опыт волонтерства</label>
+                            <textarea id="experience" name="experience" rows="4" placeholder="Расскажите о своем опыте волонтерской деятельности"></textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="step-buttons">
+                        <button type="button" class="btn btn-outline" id="prevStep3">Назад</button>
+                        <button type="button" class="btn btn-primary" id="nextStep3">Продолжить</button>
+                    </div>
+                </div>
+                
+                <!-- Ступень 4: Подтверждение -->
+                <div class="form-step" id="step4">
+                    <h2 class="step-title">Подтверждение регистрации</h2>
+                    <p class="step-description">Проверьте информацию и завершите регистрацию</p>
+                    
+                    <div class="confirmation-content">
+                        <div class="avatar-upload">
+                            <div class="avatar-preview" id="avatarPreview">
+                                <i class="fas fa-camera"></i>
+                                <span>Загрузить фото</span>
+                            </div>
+                            <input type="file" id="avatarUpload" name="avatar" accept="image/*" style="display: none;">
+                        </div>
+                        
+                        <div class="confirmation-summary">
+                            <h3>Сводка данных</h3>
+                            <div class="summary-content" id="summaryContent">
+                                <!-- Данные будут заполнены JavaScript -->
+                            </div>
+                        </div>
+                        
+                        <div class="confirmation-checkboxes">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="rules" name="rules" required>
+                                <label for="rules">Согласен с правилами фестиваля</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <label for="newsletter">Хочу получать новости о фестивале</label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="step-buttons">
+                        <button type="button" class="btn btn-outline" id="prevStep4">Назад</button>
+                        <button type="button" class="btn btn-primary" id="submitRegistration" onclick="location.href='thankyou.html'">
+                            Завершить регистрацию
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo">
+                        <svg width="40" height="40" viewBox="0 0 60 60" class="logo-svg">
+                            <path d="M30,5 C40,5 50,15 50,25 C50,35 40,45 30,45 C20,45 10,35 10,25 C10,15 20,5 30,5 Z" fill="#2E8B57"/>
+                            <path d="M30,15 C36,15 40,20 40,25 C40,30 36,35 30,35 C24,35 20,30 20,25 C20,20 24,15 30,15 Z" fill="white"/>
+                        </svg>
+                        <div class="logo-text">
+                            <span class="logo-title">Зеленая волна</span>
+                            <span class="logo-subtitle">Сочи 2025</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">
+                        Экологический фестиваль в поддержку устойчивого развития и сохранения природы.
+                    </p>
+                </div>
+                
+                <div class="footer-contacts">
+                    <h3 class="footer-title">Контакты</h3>
+                    <ul class="contact-list">
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+78621234567">+7 (862) 123-45-67</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:wave@sochi-eco.ru">wave@sochi-eco.ru</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>г. Сочи, Парк Ривьера</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="footer-nav">
+                    <h3 class="footer-title">Навигация</h3>
+                    <ul class="footer-nav-list">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="map.html">Карта фестиваля</a></li>
+                        <li><a href="account.html">Личный кабинет</a></li>
+                        <li><a href="#" id="privacyLink">Политика конфиденциальности</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Зеленая волна — Сочи. Все права защищены.</p>
+                <p>Год экологии и устойчивого развития в России</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно политики конфиденциальности -->
+    <div class="modal" id="privacyModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Политика конфиденциальности</h3>
+                <button class="modal-close" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Мы ценим ваше доверие и обязуемся защищать ваши персональные данные. Настоящая Политика конфиденциальности описывает, как мы собираем, используем и защищаем информацию, которую вы предоставляете нам при использовании нашего сайта.</p>
+                <p>Собираемая информация включает имя, email, телефон и другие данные, необходимые для регистрации на фестиваль. Мы не передаем ваши данные третьим лицам без вашего согласия.</p>
+                <p>Если у вас есть вопросы относительно нашей политики конфиденциальности, пожалуйста, свяжитесь с нами по email: wave@sochi-eco.ru</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/registration.js"></script>
+</body>
+</html>

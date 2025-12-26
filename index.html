@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зеленая волна — Сочи: Наш дом, наша планета</title>
+    <link rel="stylesheet" href="css/stayle.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <svg width="60" height="60" viewBox="0 0 60 60" class="logo-svg">
+                        <path d="M30,5 C40,5 50,15 50,25 C50,35 40,45 30,45 C20,45 10,35 10,25 C10,15 20,5 30,5 Z" fill="#2E8B57"/>
+                        <path d="M30,15 C36,15 40,20 40,25 C40,30 36,35 30,35 C24,35 20,30 20,25 C20,20 24,15 30,15 Z" fill="white"/>
+                        <path d="M25,50 L35,50 L40,55 L20,55 Z" fill="#2E8B57"/>
+                        <path d="M30,0 L35,10 L25,10 Z" fill="#2E8B57"/>
+                    </svg>
+                    <div class="logo-text">
+                        <span class="logo-title">Зеленая волна</span>
+                        <span class="logo-subtitle">Сочи 2025</span>
+                    </div>
+                </a>
+                
+                <nav class="nav">
+                    <button class="menu-toggle" id="menuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-list" id="navList">
+                        <li><a href="#program">Программа фестиваля</a></li>
+                        <li><a href="map.html">Карта фестиваля</a></li>
+                        <li><a href="#registration">Стать волонтером</a></li>
+                        <li><a href="workshop.html">Эко-мастерские</a></li>
+                        <li><a href="#footer">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+                <a href="account.html" class="btn btn-outline">
+                    <i class="fas fa-user"></i> Личный кабинет
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Герой-секция -->
+    <section class="hero">
+        <div class="hero-background" style="background-image: url('media/img/hero-bg.jpg');"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Зеленая волна — Сочи</h1>
+                <h2 class="hero-subtitle">Наш дом, наша планета</h2>
+                <p class="hero-description">
+                    Присоединяйтесь к масштабному экологическому фестивалю в Сочи! 
+                    Три дня интерактивных мероприятий, мастер-классов и лекций о сохранении природы.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#program" class="btn btn-primary">Узнать программу</a>
+                    <a href="#registration" class="btn btn-secondary">Зарегистрироваться</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция программы фестиваля -->
+    <section class="program" id="program">
+        <div class="container">
+            <h2 class="section-title">Программа фестиваля</h2>
+            <p class="section-subtitle">Ключевые мероприятия дня</p>
+            
+            <div class="program-slider">
+                <div class="slider-track">
+                    <div class="program-card">
+                        <div class="program-card-header">
+                            <span class="program-time">10:00 - 12:00</span>
+                            <span class="program-place">Главная сцена</span>
+                        </div>
+                        <h3 class="program-card-title">Открытие фестиваля</h3>
+                        <p class="program-card-description">
+                            Торжественное открытие фестиваля с участием представителей администрации города и эко-активистов.
+                        </p>
+                        <div class="program-tag">
+                            <i class="fas fa-star"></i> Церемония
+                        </div>
+                        <a href="#" class="btn btn-small">Подробнее</a>
+                    </div>
+                    
+                    <div class="program-card">
+                        <div class="program-card-header">
+                            <span class="program-time">12:30 - 14:00</span>
+                            <span class="program-place">Шатер №1</span>
+                        </div>
+                        <h3 class="program-card-title">Мастер-класс: Эко-сумки</h3>
+                        <p class="program-card-description">
+                            Научитесь создавать стильные сумки из старых футболок и других материалов.
+                        </p>
+                        <div class="program-tag">
+                            <i class="fas fa-paint-brush"></i> Мастер-класс
+                        </div>
+                        <a href="workshop.html" class="btn btn-small">Подробнее</a>
+                    </div>
+                    
+                    <div class="program-card">
+                        <div class="program-card-header">
+                            <span class="program-time">15:00 - 16:30</span>
+                            <span class="program-place">Конференц-зал</span>
+                        </div>
+                        <h3 class="program-card-title">Лекция: Устойчивое развитие</h3>
+                        <p class="program-card-description">
+                            Эксперт в области экологии расскажет о принципах устойчивого развития городов.
+                        </p>
+                        <div class="program-tag">
+                            <i class="fas fa-graduation-cap"></i> Лекция
+                        </div>
+                        <a href="#" class="btn btn-small">Подробнее</a>
+                    </div>
+                    
+                    <div class="program-card">
+                        <div class="program-card-header">
+                            <span class="program-time">17:00 - 19:00</span>
+                            <span class="program-place">Детская площадка</span>
+                        </div>
+                        <h3 class="program-card-title">Эко-квест для детей</h3>
+                        <p class="program-card-description">
+                            Интерактивная игра для детей по сортировке отходов и изучению природы.
+                        </p>
+                        <div class="program-tag">
+                            <i class="fas fa-child"></i> Развлечения
+                        </div>
+                        <a href="#" class="btn btn-small">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция участия -->
+    <section class="participation" id="participation">
+        <div class="container">
+            <h2 class="section-title">Стать частью фестиваля</h2>
+            <p class="section-subtitle">Выберите свою роль в экологическом движении</p>
+            
+            <div class="participation-cards">
+                <div class="participation-card">
+                    <div class="participation-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="participation-card-title">Участник</h3>
+                    <p class="participation-card-description">
+                        Примите участие в мероприятиях фестиваля, посетите мастер-классы и лекции.
+                    </p>
+                    <ul class="benefits-list">
+                        <li><i class="fas fa-check"></i> Доступ ко всем мероприятиям</li>
+                        <li><i class="fas fa-check"></i> Участие в розыгрышах призов</li>
+                        <li><i class="fas fa-check"></i> Эко-сувенир на память</li>
+                        <li><i class="fas fa-check"></i> Сертификат участника</li>
+                    </ul>
+                    <a href="#registration-form" class="btn btn-primary">Заполнить анкету</a>
+                </div>
+                
+                <div class="participation-card">
+                    <div class="participation-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3 class="participation-card-title">Волонтер</h3>
+                    <p class="participation-card-description">
+                        Помогите в организации фестиваля и внесите свой вклад в экологическое движение.
+                    </p>
+                    <ul class="benefits-list">
+                        <li><i class="fas fa-check"></i> Форма волонтера</li>
+                        <li><i class="fas fa-check"></i> Питание в дни фестиваля</li>
+                        <li><i class="fas fa-check"></i> Благодарственное письмо</li>
+                        <li><i class="fas fa-check"></i> Знакомство с эко-активистами</li>
+                    </ul>
+                    <a href="#registration-form" class="btn btn-primary">Заполнить анкету</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма регистрации -->
+    <section class="registration-form" id="registration-form">
+        <div class="container">
+            <h2 class="section-title">Предварительная регистрация</h2>
+            <p class="section-subtitle">Оставьте заявку для участия в фестивале</p>
+            
+            <form class="form" id="preRegistrationForm">
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+                </div>
+                
+                <div class="form-group">
+                    <label for="participation-type">Тип участия *</label>
+                    <select id="participation-type" name="participation-type" required>
+                        <option value="" disabled selected>Выберите тип участия</option>
+                        <option value="participant">Участник</option>
+                        <option value="volunteer">Волонтер</option>
+                    </select>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="privacy" name="privacy" required>
+                    <label for="privacy">
+                        Я согласен на обработку персональных данных и рассылку
+                    </label>
+                </div>
+                
+                <button type="button" class="btn btn-primary btn-block" onclick="location.href='thankyou.html'">
+                    Отправить заявку
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Подвал сайта -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo">
+                        <svg width="40" height="40" viewBox="0 0 60 60" class="logo-svg">
+                            <path d="M30,5 C40,5 50,15 50,25 C50,35 40,45 30,45 C20,45 10,35 10,25 C10,15 20,5 30,5 Z" fill="#2E8B57"/>
+                            <path d="M30,15 C36,15 40,20 40,25 C40,30 36,35 30,35 C24,35 20,30 20,25 C20,20 24,15 30,15 Z" fill="white"/>
+                        </svg>
+                        <div class="logo-text">
+                            <span class="logo-title">Зеленая волна</span>
+                            <span class="logo-subtitle">Сочи 2025</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">
+                        Экологический фестиваль в поддержку устойчивого развития и сохранения природы.
+                    </p>
+                </div>
+                
+                <div class="footer-contacts">
+                    <h3 class="footer-title">Контакты</h3>
+                    <ul class="contact-list">
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+78621234567">+7 (862) 123-45-67</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:wave@sochi-eco.ru">wave@sochi-eco.ru</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>г. Сочи, Парк Ривьера</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="footer-nav">
+                    <h3 class="footer-title">Навигация</h3>
+                    <ul class="footer-nav-list">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="map.html">Карта фестиваля</a></li>
+                        <li><a href="account.html">Личный кабинет</a></li>
+                        <li><a href="#" id="privacyLink">Политика конфиденциальности</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Зеленая волна — Сочи. Все права защищены.</p>
+                <p>Год экологии и устойчивого развития в России</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно политики конфиденциальности -->
+    <div class="modal" id="privacyModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Политика конфиденциальности</h3>
+                <button class="modal-close" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Мы ценим ваше доверие и обязуемся защищать ваши персональные данные. Настоящая Политика конфиденциальности описывает, как мы собираем, используем и защищаем информацию, которую вы предоставляете нам при использовании нашего сайта.</p>
+                <p>Собираемая информация включает имя, email, телефон и другие данные, необходимые для регистрации на фестиваль. Мы не передаем ваши данные третьим лицам без вашего согласия.</p>
+                <p>Если у вас есть вопросы относительно нашей политики конфиденциальности, пожалуйста, свяжитесь с нами по email: wave@sochi-eco.ru</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/menu.js"></script>
+</body>
+</html>
